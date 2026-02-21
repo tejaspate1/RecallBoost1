@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecallBoost — Dashboard</title>
+    <meta name="description" content="RecallBoost — Your personal cognitive reinforcement dashboard.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Mobile Hamburger -->
+    <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">☰</button>
+
+    <div class="app-layout">
+
+        <!-- ========== SIDEBAR ========== -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-logo">
+                <h2>Recall<span>Boost</span></h2>
+                <small>Memory Reinforcement</small>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#" class="active" data-section="dashboard">
+                    <span class="nav-icon">📊</span> Dashboard
+                </a>
+                <a href="#" data-section="integrations">
+                    <span class="nav-icon">🔗</span> Integrations
+                </a>
+                <a href="#" data-section="subscription">
+                    <span class="nav-icon">💎</span> Subscription
+                </a>
+                <a href="#" data-section="questions">
+                    <span class="nav-icon">❓</span> Questions
+                </a>
+                <a href="#" data-section="settings">
+                    <span class="nav-icon">⚙️</span> Settings
+                </a>
+                <a href="#" data-section="contact">
+                    <span class="nav-icon">✉️</span> Contact
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="sidebar-user">
+                    <div class="sidebar-avatar">TK</div>
+                    <div class="sidebar-user-info">
+                        <strong>Tanush Kandpal</strong>
+                        <small>Pro Plan</small>
+                    </div>
+                </div>
+                <a href="index.html"
+                    style="display:block; margin-top:12px; font-size:.78rem; color:rgba(255,255,255,.4);">Sign Out →</a>
+            </div>
+        </aside>
+
+        <!-- ========== MAIN CONTENT ========== -->
+        <main class="main-content">
+
+            <!-- ===== DASHBOARD ===== -->
+            <section class="app-section active" id="section-dashboard">
+                <div class="page-header">
+                    <h1>Good afternoon, Tanush 👋</h1>
+                    <p>Here's your memory reinforcement overview for today.</p>
+                </div>
+
+                <div class="stats-row">
+                    <div class="stat-card">
+                        <div class="stat-label">Today's Challenges</div>
+                        <div class="stat-value">3</div>
+                        <div class="stat-sub">Ready to go</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Retention Score</div>
+                        <div class="stat-value">87%</div>
+                        <div class="stat-sub">↑ 4% from yesterday</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Streak</div>
+                        <div class="stat-value">12</div>
+                        <div class="stat-sub">🔥 days in a row</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Items Learned</div>
+                        <div class="stat-value">248</div>
+                        <div class="stat-sub">+9 today</div>
+                    </div>
+                </div>
+
+                <!-- Retention Chart -->
+                <div class="retention-chart">
+                    <h3>Weekly Retention</h3>
+                    <div class="chart-bars">
+                        <div class="chart-bar" style="height:65%; background:var(--btn-secondary);"><span
+                                class="bar-label">Mon</span></div>
+                        <div class="chart-bar" style="height:72%; background:var(--btn-secondary);"><span
+                                class="bar-label">Tue</span></div>
+                        <div class="chart-bar" style="height:58%; background:var(--btn-secondary);"><span
+                                class="bar-label">Wed</span></div>
+                        <div class="chart-bar" style="height:80%; background:var(--btn-secondary);"><span
+                                class="bar-label">Thu</span></div>
+                        <div class="chart-bar" style="height:90%; background:var(--btn-secondary);"><span
+                                class="bar-label">Fri</span></div>
+                        <div class="chart-bar" style="height:76%; background:var(--link);"><span
+                                class="bar-label">Sat</span></div>
+                        <div class="chart-bar" style="height:87%; background:var(--link);"><span
+                                class="bar-label">Today</span></div>
+                    </div>
+                </div>
+
+                <!-- Today's Challenges -->
+                <h2 style="margin-bottom:16px;">Today's Challenges</h2>
+                <div class="challenge-list">
+                    <div class="challenge-card">
+                        <div class="challenge-icon mcq">🎯</div>
+                        <div class="challenge-body">
+                            <h3>Multiple Choice</h3>
+                            <p>AP World History — The Ottoman Empire & Gunpowder Empires</p>
+                            <div class="challenge-meta">
+                                <span class="badge badge-coral">MCQ</span>
+                                <span>Source: AP World Notes</span>
+                                <span>•</span>
+                                <span>2 min ago</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-sm">Start</button>
+                    </div>
+
+                    <div class="challenge-card">
+                        <div class="challenge-icon short">✏️</div>
+                        <div class="challenge-body">
+                            <h3>Short Response</h3>
+                            <p>AP Calculus AB — Derivatives & the Chain Rule</p>
+                            <div class="challenge-meta">
+                                <span class="badge badge-dark">Short Answer</span>
+                                <span>Source: Calculus Textbook</span>
+                                <span>•</span>
+                                <span>1 hr ago</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-sm">Start</button>
+                    </div>
+
+                    <div class="challenge-card">
+                        <div class="challenge-icon match">🧩</div>
+                        <div class="challenge-body">
+                            <h3>Matching</h3>
+                            <p>Basic Arithmetic — Order of Operations & Fractions</p>
+                            <div class="challenge-meta">
+                                <span class="badge badge-green">Matching</span>
+                                <span>Source: Math Worksheet</span>
+                                <span>•</span>
+                                <span>3 hrs ago</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-sm">Start</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== INTEGRATIONS ===== -->
+            <section class="app-section" id="section-integrations">
+                <div class="page-header">
+                    <h1>Integrations</h1>
+                    <p>Connect your apps and choose which data sources feed your memory challenges.</p>
+                </div>
+
+                <div class="integrations-grid">
+                    <div class="integration-card">
+                        <div class="integration-icon" style="background:#e8f0fe; color:#4285f4;">📄</div>
+                        <div class="integration-info">
+                            <h3>Google Docs</h3>
+                            <p>Documents you open & edit</p>
+                        </div>
+                        <label class="toggle"><input type="checkbox" checked><span class="slider"></span></label>
+                    </div>
+
+                    <div class="integration-card">
+                        <div class="integration-icon" style="background:#fce8e6; color:#ea4335;">📧</div>
+                        <div class="integration-info">
+                            <h3>Gmail</h3>
+                            <p>Emails you read & compose</p>
+                        </div>
+                        <label class="toggle"><input type="checkbox" checked><span class="slider"></span></label>
+                    </div>
+
+                    <div class="integration-card">
+                        <div class="integration-icon" style="background:#e6f4ea; color:#34a853;">📊</div>
+                        <div class="integration-info">
+                            <h3>Google Sheets</h3>
+                            <p>Spreadsheets you work with</p>
+                        </div>
+                        <label class="toggle"><input type="checkbox"><span class="slider"></span></label>
+                    </div>
+
+                    <div class="integration-card">
+                        <div class="integration-icon" style="background:#fef7e0; color:#fbbc05;">📽️</div>
+                        <div class="integration-info">
+                            <h3>Google Slides</h3>
+                            <p>Presentations you create or view</p>
+                        </div>
+                        <label class="toggle"><input type="checkbox" checked><span class="slider"></span></label>
+                    </div>
+
+                    <div class="integration-card">
+                        <div class="integration-icon" style="background:#ece0f5; color:#7b2ff7;">💬</div>
+                        <div class="integration-info">
+                            <h3>Slack</h3>
+                            <p>Messages & channel discussions</p>
+                        </div>
+                        <label class="toggle"><input type="checkbox" checked><span class="slider"></span></label>
+                    </div>
+
+                    <div class="integration-card">
+                        <div class="integration-icon" style="background:#e0ecf8; color:#0078d4;">📋</div>
+                        <div class="integration-info">
+                            <h3>Microsoft 365</h3>
+                            <p>Word, Excel, PowerPoint, Outlook</p>
+                        </div>
+                        <label class="toggle"><input type="checkbox"><span class="slider"></span></label>
+                    </div>
+
+                    <div class="integration-card">
+                        <div class="integration-icon" style="background:#e3f2fd; color:#0288d1;">📝</div>
+                        <div class="integration-info">
+                            <h3>Notion</h3>
+                            <p>Pages and databases</p>
+                        </div>
+                        <label class="toggle"><input type="checkbox"><span class="slider"></span></label>
+                    </div>
+
+                    <div class="integration-card">
+                        <div class="integration-icon" style="background:#fde8e2; color:#c46a56;">🗂️</div>
+                        <div class="integration-info">
+                            <h3>Google Drive</h3>
+                            <p>All files & folders</p>
+                        </div>
+                        <label class="toggle"><input type="checkbox" checked><span class="slider"></span></label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== SUBSCRIPTION ===== -->
+            <section class="app-section" id="section-subscription">
+                <div class="page-header">
+                    <h1>Subscription</h1>
+                    <p>Choose the plan that fits your learning goals.</p>
+                </div>
+
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <div class="plan-name">Free</div>
+                        <div class="plan-price">$0<span>/mo</span></div>
+                        <div class="plan-desc">Get started with basic recall</div>
+                        <ul>
+                            <li>3 challenges per day</li>
+                            <li>1 integration</li>
+                            <li>Basic retention tracking</li>
+                            <li>MCQ format only</li>
+                        </ul>
+                        <button class="btn btn-secondary" disabled>Free Tier</button>
+                    </div>
+
+                    <div class="pricing-card featured">
+                        <div class="plan-name">Pro</div>
+                        <div class="plan-price">$9<span>/mo</span></div>
+                        <div class="plan-desc">Unlock full memory potential</div>
+                        <ul>
+                            <li>Unlimited challenges</li>
+                            <li>All integrations</li>
+                            <li>Advanced retention analytics</li>
+                            <li>All question formats</li>
+                            <li>Spaced repetition engine</li>
+                            <li>Priority support</li>
+                        </ul>
+                        <button class="btn btn-success">✓ Current Plan</button>
+                    </div>
+
+                    <div class="pricing-card">
+                        <div class="plan-name">Team</div>
+                        <div class="plan-price">$29<span>/mo</span></div>
+                        <div class="plan-desc">Boost your entire team's recall</div>
+                        <ul>
+                            <li>Everything in Pro</li>
+                            <li>Up to 25 team members</li>
+                            <li>Shared knowledge base</li>
+                            <li>Team retention metrics</li>
+                            <li>Admin dashboard</li>
+                            <li>SSO & advanced security</li>
+                        </ul>
+                        <button class="btn btn-primary">Contact Sales</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== QUESTIONS ===== -->
+            <section class="app-section" id="section-questions">
+                <div class="page-header">
+                    <h1>Questions</h1>
+                    <p>Preview and practice your memory challenges.</p>
+                </div>
+
+                <div class="question-viewer">
+                    <!-- MCQ 1 — AP World History -->
+                    <div class="question-card">
+                        <div class="q-type">Multiple Choice — AP World History</div>
+                        <div class="q-text">Which empire is considered one of the three major "Gunpowder Empires"
+                            alongside the Safavid and Mughal Empires?</div>
+                        <div class="q-options" id="q1-options">
+                            <div class="q-option" data-correct="false">A) The Roman Empire</div>
+                            <div class="q-option" data-correct="true">B) The Ottoman Empire</div>
+                            <div class="q-option" data-correct="false">C) The Mongol Empire</div>
+                            <div class="q-option" data-correct="false">D) The British Empire</div>
+                        </div>
+                        <div style="margin-top:14px;">
+                            <button class="btn btn-primary btn-sm" onclick="submitMCQ(this, 'q1-options')">Submit
+                                Answer</button>
+                        </div>
+                        <div class="answer-feedback"></div>
+                    </div>
+
+                    <!-- MCQ 2 — AP Calculus -->
+                    <div class="question-card">
+                        <div class="q-type">Multiple Choice — AP Calculus AB</div>
+                        <div class="q-text">What is the derivative of f(x) = 3x&#8308; - 5x&#178; + 7?</div>
+                        <div class="q-options" id="q2-options">
+                            <div class="q-option" data-correct="true">A) f'(x) = 12x&#179; - 10x</div>
+                            <div class="q-option" data-correct="false">B) f'(x) = 12x&#179; - 5x</div>
+                            <div class="q-option" data-correct="false">C) f'(x) = 3x&#179; - 10x + 7</div>
+                            <div class="q-option" data-correct="false">D) f'(x) = 12x&#8308; - 10x&#178;</div>
+                        </div>
+                        <div style="margin-top:14px;">
+                            <button class="btn btn-primary btn-sm" onclick="submitMCQ(this, 'q2-options')">Submit
+                                Answer</button>
+                        </div>
+                        <div class="answer-feedback"></div>
+                    </div>
+
+                    <!-- MCQ 3 — Basic Math -->
+                    <div class="question-card">
+                        <div class="q-type">Multiple Choice — Basic Arithmetic</div>
+                        <div class="q-text">What is the result of 8 + 2 x 5?</div>
+                        <div class="q-options" id="q3-options">
+                            <div class="q-option" data-correct="false">A) 50</div>
+                            <div class="q-option" data-correct="true">B) 18</div>
+                            <div class="q-option" data-correct="false">C) 25</div>
+                            <div class="q-option" data-correct="false">D) 40</div>
+                        </div>
+                        <div style="margin-top:14px;">
+                            <button class="btn btn-primary btn-sm" onclick="submitMCQ(this, 'q3-options')">Submit
+                                Answer</button>
+                        </div>
+                        <div class="answer-feedback"></div>
+                    </div>
+
+                    <!-- Short Response — AP World History -->
+                    <div class="question-card">
+                        <div class="q-type">Short Response — AP World History</div>
+                        <div class="q-text">Briefly explain the significance of the Silk Road in connecting
+                            civilizations during the Classical Era.</div>
+                        <div class="form-group q-input">
+                            <textarea id="q4-textarea" placeholder="Type your response here..."></textarea>
+                        </div>
+                        <button class="btn btn-primary btn-sm"
+                            onclick="submitText(this, 'q4-textarea', true, 'Great answer! The Silk Road was a network of trade routes connecting China to the Mediterranean. It facilitated the exchange of goods (silk, spices, metals), ideas (religions like Buddhism and Islam), and technologies across Eurasia from roughly the 2nd century BCE to the 15th century CE.')">Submit
+                            Answer</button>
+                        <div class="answer-feedback"></div>
+                    </div>
+
+                    <!-- FRQ — Calculus -->
+                    <div class="question-card">
+                        <div class="q-type">Free Response — AP Calculus AB</div>
+                        <div class="q-text">Explain what the Chain Rule is and provide an example of how to
+                            differentiate a composite function.</div>
+                        <div class="form-group q-input">
+                            <textarea id="q5-textarea" placeholder="Write your detailed response..."></textarea>
+                        </div>
+                        <button class="btn btn-primary btn-sm"
+                            onclick="submitText(this, 'q5-textarea', true, 'Nice work! The Chain Rule states that the derivative of a composite function f(g(x)) is f\'(g(x)) * g\'(x). For example, if h(x) = (3x + 1)&#178;, then h\'(x) = 2(3x + 1) * 3 = 6(3x + 1).')">Submit
+                            Answer</button>
+                        <div class="answer-feedback"></div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ===== SETTINGS ===== -->
+            <section class="app-section" id="section-settings">
+                <div class="page-header">
+                    <h1>Settings</h1>
+                    <p>Manage your profile, notifications, and privacy preferences.</p>
+                </div>
+
+                <div class="card card-flat" style="max-width:680px;">
+                    <!-- Profile -->
+                    <div class="settings-section">
+                        <h3>Profile</h3>
+                        <div class="form-group">
+                            <label for="s-name">Display Name</label>
+                            <input type="text" id="s-name" value="Tanush Kandpal">
+                        </div>
+                        <div class="form-group">
+                            <label for="s-email">Email</label>
+                            <input type="email" id="s-email" value="tanush.kandpal@example.com">
+                        </div>
+                        <button class="btn btn-primary btn-sm">Save Changes</button>
+                    </div>
+
+                    <!-- Notifications -->
+                    <div class="settings-section" style="margin-top:32px;">
+                        <h3>Notifications</h3>
+                        <div class="settings-row">
+                            <div class="settings-label">
+                                <h4>Daily Challenge Reminder</h4>
+                                <p>Get notified when new challenges are ready</p>
+                            </div>
+                            <label class="toggle"><input type="checkbox" checked><span class="slider"></span></label>
+                        </div>
+                        <div class="settings-row">
+                            <div class="settings-label">
+                                <h4>Weekly Retention Report</h4>
+                                <p>Receive a summary of your weekly performance</p>
+                            </div>
+                            <label class="toggle"><input type="checkbox" checked><span class="slider"></span></label>
+                        </div>
+                        <div class="settings-row">
+                            <div class="settings-label">
+                                <h4>Streak Alerts</h4>
+                                <p>Be reminded before your streak breaks</p>
+                            </div>
+                            <label class="toggle"><input type="checkbox"><span class="slider"></span></label>
+                        </div>
+                    </div>
+
+                    <!-- Privacy -->
+                    <div class="settings-section" style="margin-top:32px;">
+                        <h3>Privacy & Data</h3>
+                        <div class="settings-row">
+                            <div class="settings-label">
+                                <h4>On-Device Processing</h4>
+                                <p>Keep all content analysis on your device</p>
+                            </div>
+                            <label class="toggle"><input type="checkbox" checked><span class="slider"></span></label>
+                        </div>
+                        <div class="settings-row">
+                            <div class="settings-label">
+                                <h4>Anonymous Analytics</h4>
+                                <p>Share anonymized quiz performance data</p>
+                            </div>
+                            <label class="toggle"><input type="checkbox"><span class="slider"></span></label>
+                        </div>
+                        <div class="settings-row">
+                            <div class="settings-label">
+                                <h4>Data Retention</h4>
+                                <p>How long to keep processed content data</p>
+                            </div>
+                            <select
+                                style="width:auto; padding:8px 14px; border:2px solid var(--border); border-radius:var(--radius-sm); font-family:inherit; font-size:.85rem; background:var(--white); color:var(--text);">
+                                <option>30 days</option>
+                                <option selected>90 days</option>
+                                <option>1 year</option>
+                                <option>Forever</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Danger Zone -->
+                    <div class="settings-section" style="margin-top:32px;">
+                        <h3>Danger Zone</h3>
+                        <div class="settings-row">
+                            <div class="settings-label">
+                                <h4>Delete All Data</h4>
+                                <p>Permanently erase all your challenges, retention data, and integrations</p>
+                            </div>
+                            <button class="btn btn-danger btn-sm">Delete Data</button>
+                        </div>
+                        <div class="settings-row">
+                            <div class="settings-label">
+                                <h4>Delete Account</h4>
+                                <p>Remove your account and all associated data</p>
+                            </div>
+                            <button class="btn btn-danger btn-sm">Delete Account</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== CONTACT ===== -->
+            <section class="app-section" id="section-contact">
+                <div class="page-header">
+                    <h1>Contact Us</h1>
+                    <p>Have a question, suggestion, or need help? Reach out to our team.</p>
+                </div>
+
+                <div class="contact-layout">
+                    <div class="card card-flat">
+                        <form onsubmit="return false;">
+                            <div class="form-group">
+                                <label for="c-name">Name</label>
+                                <input type="text" id="c-name" placeholder="Your name">
+                            </div>
+                            <div class="form-group">
+                                <label for="c-email">Email</label>
+                                <input type="email" id="c-email" placeholder="you@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="c-subject">Subject</label>
+                                <select id="c-subject">
+                                    <option>General Inquiry</option>
+                                    <option>Bug Report</option>
+                                    <option>Feature Request</option>
+                                    <option>Billing</option>
+                                    <option>Partnership</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="c-message">Message</label>
+                                <textarea id="c-message" placeholder="Tell us what's on your mind…"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info">
+                        <h3>Other Ways to Reach Us</h3>
+                        <p>We typically respond within 24 hours.</p>
+                        <div class="contact-item">
+                            <span class="ci-icon">📧</span> support@recallboost.app
+                        </div>
+                        <div class="contact-item">
+                            <span class="ci-icon">💬</span> Live chat (Pro & Team plans)
+                        </div>
+                        <div class="contact-item">
+                            <span class="ci-icon">🐦</span> <a href="#">@RecallBoost</a> on Twitter
+                        </div>
+                        <div class="contact-item">
+                            <span class="ci-icon">📖</span> <a href="#">Help Center & FAQ</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
